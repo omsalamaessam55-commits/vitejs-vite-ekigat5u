@@ -1,0 +1,11 @@
+import { useState } from "preact/hooks";
+
+  export default function App() {
+    return (
+        <div style={{ padding: 20, fontFamily: "Arial" }}>
+              <h1>Psychiatry App is Running 🧠</h1>
+                    <p>Setup successful</p>
+                        </div>
+                          );
+                          }
+                    
